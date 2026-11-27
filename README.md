@@ -18,7 +18,7 @@ SAUDEDIGITAL/
 
 ## Andamento do projeto
 
-- [ ] Fase 1 — Contexto e requisitos
+- [x] Fase 1 — Contexto e requisitos
 - [ ] Fase 2 — Regras de negócio
 - [ ] Fase 3 — Modelagem conceitual (DER)
 - [ ] Fase 4 — Modelagem lógica
